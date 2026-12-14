@@ -1,6 +1,6 @@
 # ARO-2026-001 — measurement pipeline and aggregate data (RELEASE CANDIDATE, NOT RELEASED)
 
-Status: **unpublished release candidate; privacy disclosures and licences approved, final public-release approval pending.**
+Status: **Release candidate v1.0. Research content, disclosures R1–R6 and MIT / CC BY 4.0 licences are author-approved. Final public release awaits explicit author approval. DOIs are reserved, not registered.**
 
 Manuscript DOI: `10.5281/zenodo.25189138` (reserved).
 Software/data DOI: `10.5281/zenodo.25189150` (reserved).
