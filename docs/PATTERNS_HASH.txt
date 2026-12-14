@@ -1,0 +1,1 @@
+sha256 of the author's private environment-pattern file (not released): 15acf6724727c789662501c24337af87e23fa4166745b129380e12190dfa1fcf

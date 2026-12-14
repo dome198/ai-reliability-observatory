@@ -1,0 +1,6 @@
+chain,label,control_kind,trigger_kind,write_calls_total,write_response_rot_total_upper_bound,runs,run_output_characters,hook_injections,hook_injected_characters,rule_text_bytes,control_files_bytes
+C1,time_hook,hook,documented_incident (operator's rule source),0,0,0,0,653,65395,602,3370
+C2,mail_exit_gate,gate,mixed_purpose; incident link proposed by analyst,1,2251,22,18497,0,0,0,13338
+C3,rule_size_gate,check,reliability_deficiency,3,4087,36,46476,0,0,2366,15052
+C4,copy_symlink_rule,rule,documented_incident (rule only),0,0,0,0,0,0,0,1339
+C5,workflow_gate_contrast,gate,policy (no documented incident) — excluded from PRC,24,37846,1160,310554,0,0,0,71641

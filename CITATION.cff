@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Cite the associated preprint and this software. Both DOIs are reserved; neither record is published yet."
+title: "ARO-2026-001 measurement pipeline and aggregate data (preprint draft, not released)"
+version: "1.0"
+doi: "10.5281/zenodo.25189150"
+repository-code: "https://github.com/dome198/ai-reliability-observatory"
+type: software
+authors:
+  - family-names: "Kovács"
+    given-names: "Pál"
+    affiliation: "Independent Researcher, Hungary"
+    orcid: "https://orcid.org/0009-0005-7242-6144"
+license: MIT
+keywords: [AI agents, reliability, harness engineering, cost of quality, agent logs]
+preferred-citation:
+  type: report
+  title: "The Hidden Cost of AI Reliability: A Single-User Case Study of User-Built Defensive Infrastructure and Its Operational Overhead in Agentic AI Systems"
+  authors:
+    - family-names: "Kovács"
+      given-names: "Pál"
+      affiliation: "Independent Researcher, Hungary"
+      orcid: "https://orcid.org/0009-0005-7242-6144"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25189138"
+  notes: "Unpublished preprint release candidate, ARO-2026-001. DOI reserved, not registered."

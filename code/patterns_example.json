@@ -1,0 +1,51 @@
+{
+ "guard": "(CLAUDE\\.md|AGENTS\\.md|MEMORY\\.md|rule-library|/hooks?/|settings(\\.local)?\\.json|RULES\\.md|\\.claude/skills/[^\\s\\\"']*SKILL\\.md)",
+ "coord": "(task-monitor|monitor-todo|/monitor/|mcp_server|mcp-server)",
+ "inventory": [
+  [
+   "\u0150R",
+   "rule files",
+   [
+    "~/.claude/CLAUDE.md",
+    "~/AGENTS.md",
+    "~/.claude/rules/*.md"
+   ]
+  ],
+  [
+   "\u0150R",
+   "hooks and settings",
+   [
+    "~/.claude/settings.json",
+    "~/.claude/hooks/*.py"
+   ]
+  ],
+  [
+   "KOORD",
+   "task monitor",
+   [
+    "~/bin/task-monitor"
+   ]
+  ]
+ ],
+ "classes": [
+  [
+   "R-STARTUP",
+   "rule text loaded at session start",
+   "/(CLAUDE|AGENTS)\\.md$"
+  ],
+  [
+   "G-HOOK",
+   "hooks, gates, settings",
+   "settings\\.json$|/hooks?/"
+  ],
+  [
+   "K-COORD",
+   "coordination tools",
+   "monitor|mcp"
+  ]
+ ],
+ "loaded_verified": [
+  "~/.claude/CLAUDE.md",
+  "~/AGENTS.md"
+ ]
+}

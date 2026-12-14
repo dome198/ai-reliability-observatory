@@ -1,0 +1,1 @@
+The author approved the Creative Commons Attribution 4.0 International licence for `data/`, `docs/` and the manuscript (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/) and the MIT licence for code in `code/` and `tools/` (`LICENSE`). This is an unpublished release candidate; public release still requires final author approval.

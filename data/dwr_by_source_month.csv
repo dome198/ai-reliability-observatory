@@ -1,0 +1,8 @@
+source,month,rounds,defensive_write_rounds,research_tooling_marked_dwr,dwr_excl_research,dwr_rot,research_marked_dwr_rot
+claude-code,all,494,32,5,27,304762,95883
+claude-code,2026-11,314,21,0,21,158615,0
+claude-code,2026-12,180,11,5,6,146147,95883
+opencode,all,7979,561,0,561,13749357,0
+opencode,2026-10,2628,278,0,278,7391103,0
+opencode,2026-11,4665,262,0,262,5757373,0
+opencode,2026-12,607,21,0,21,600881,0

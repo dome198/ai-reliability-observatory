@@ -1,0 +1,18 @@
+item,value
+unit,interaction round (both samples)
+seed,20261213
+rounds_total,8473
+flagged_rounds,384
+unflagged_rounds,8089
+signals_total,528
+signals_C,40
+signals_I,332
+signals_L,39
+signals_P,31
+signals_R,10
+signals_X,76
+flagged_rounds_with_1_signals,264
+flagged_rounds_with_2_signals,100
+flagged_rounds_with_3_signals,17
+flagged_rounds_with_4_signals,2
+flagged_rounds_with_5_signals,1
